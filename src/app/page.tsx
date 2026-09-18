@@ -1,24 +1,26 @@
 import { BMICalculator } from "@/components/bmi-calculator";
 
-export function generateMetadata() {
-  return {
-    title: "cekbmiyuk - Cek Berat Badan Idealmu",
-    description: "Cara simpel dan estetik untuk cek BMI dan kesehatan tubuhmu secara instan.",
-  };
-}
-
 export default function BMIAppPage() {
   return (
-    <div className="min-h-screen bg-[#F8FAFC] text-[#1E293B] font-sans selection:bg-[#00C9B1]/20 relative overflow-hidden flex items-center justify-center p-6">
-      {/* Soft Background Accents */}
-      <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-[#00C9B1]/5 rounded-full blur-[120px]"></div>
-      <div className="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-[#7C3AED]/5 rounded-full blur-[120px]"></div>
+    <div className="min-h-screen bg-neutral-50/70 text-neutral-900 font-sans selection:bg-neutral-900 selection:text-white flex items-center justify-center p-4 sm:p-8 relative">
+      {/* Subtle technical background grid */}
+      <div
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(#e5e7eb_1px,transparent_1px)] [background-size:24px_24px] opacity-60"
+        aria-hidden="true"
+      />
 
-      <div className="max-w-6xl w-full relative z-10">
-        <main className="flex items-center justify-center">
-          <BMICalculator />
-        </main>
-      </div>
+      {/* Accessible semantic wrapper for SEO bots */}
+      <header className="sr-only">
+        <h1>Free Interactive Body Mass Index (BMI) Calculator</h1>
+        <p>
+          Calculate your Body Mass Index (BMI) and check your healthy weight range based on WHO standards.
+        </p>
+      </header>
+
+      {/* Main Content Area */}
+      <main className="relative z-10 w-full max-w-4xl flex items-center justify-center">
+        <BMICalculator />
+      </main>
     </div>
   );
 }
