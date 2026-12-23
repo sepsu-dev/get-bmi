@@ -18,7 +18,7 @@ export default function BMIAppPage() {
       </header>
 
       {/* Main Content Area */}
-      <main className="relative z-10 w-full max-w-4xl flex items-center justify-center">
+      <main className="relative z-10 w-full max-w-5xl flex items-center justify-center">
         <BMICalculator />
       </main>
     </div>
